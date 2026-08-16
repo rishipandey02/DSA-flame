@@ -25,16 +25,18 @@ nums = [3,2,4], target = 6
 // const result = twoSum(nums,target)
 // console.log(result)
 
-function twoSum(nums, target) {
-  const map = new Map();
-  for (let i = 0; i < nums.length; i++) {
-    let nedded = target - nums[i];
-    if (map.has(nedded)) {
-      return [map.get(nedded), i];
-    }
-    map.set(nums[i], i);
-  }
-}
+// function twoSum(nums, target) {
+//   const map = new Map();
+//   for (let i = 0; i < nums.length; i++) {
+//     let nedded = target - nums[i];
+//     if (map.has(nedded)) {
+//       return [map.get(nedded), i];
+//     }
+//     map.set(nums[i], i);
+//   }
+// }
+
+
 const result = twoSum(nums, target);
 console.log(result);
 
