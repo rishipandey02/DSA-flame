@@ -37,8 +37,8 @@ nums = [3,2,4], target = 6
 // }
 
 
-const result = twoSum(nums, target);
-console.log(result);
+// const result = twoSum(nums, target);
+// console.log(result);
 
 // const map = new Map();
 
@@ -54,3 +54,28 @@ console.log(result);
 // console.log(map.get(7));
 // console.log(map.get(11));
 
+// function twoSum(nums, target){
+//     for(let i = 0; i<nums.length; i++){
+//         for(let j=i+1; j<nums.length; j++){
+//             if(nums[i] + nums[j] === target){
+//                 return [i+1,j+1]
+//             }
+//         }
+//     }
+// return []
+// }
+
+
+function twoSum(nums,target){
+    const map = new Map();
+    for(let i=0; i<nums.length; i++){
+        const need = target - nums[i]
+        if(map.has(need)){
+            return [map.get(need),i]
+        }
+     map.set(nums[i],i)
+    }
+}
+
+
+console.log(twoSum(nums,target))
