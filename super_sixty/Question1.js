@@ -74,3 +74,13 @@ function optimizeThirdMax(nums) {
 }
 
 console.log(optimizeThirdMax(nums))
+
+/**
+ * take three variable first,second,third
+ * start a loop on array and traverse it into following conditions
+ * first ignore duplicate first,second,third me same aate hi conntinue kr jana hai 
+ * find first maximum -->> agr element first se bada hai to - jo third me hai use second - jo second me hai use first - aur first me us element ko rkh dege 
+ * find second maximum --> agr element second se dada hai to as earlier hum - jo third me hai use second - aur second me us new eleemnt ko rkh dege 
+ * find third maximum --> agr elemnt third se bada hai to use simply third ko de dege 
+ * loop se bahar aake conditional rendering kr ke return kr lege third ko agr hai nhi hai to simply first ko return kr lege 
+ */
