@@ -27,7 +27,8 @@
 // The first distinct maximum is 3.
 // The second distinct maximum is 2 (both 2's are counted together since they have the same value).
 // The third distinct maximum is 1.
-const nums = [2,3, 4, 2];
+// const nums = [2,3, 4, 2];
+const nums = [-1, -2, -3, -4]
 
 function thirdMax(nums) {
   unique = [...new Set(nums)];
